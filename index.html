@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Personal Diary</title>
+    <link rel="stylesheet" href="style.css/main.css">
+</head>
+<body>
+
+    <div class="info-wrapper">
+        <div class="info-button-container" id="info-btn">
+            <img src="/images/icons8-info-50.png" alt="Info" class="info-icon">
+        </div>
+        <div class="info-tooltip" id="info-tooltip">
+           <p>This project is your personal interactive success journal. Track your wins, earn XP, and watch yourself grow.</p>
+           <div>
+            <h5>0 – 499 XP:  BEGINNER</h5>
+            <h5>500 – 999 XP:  ADVANCED</h5>
+            <h5>1000+ XP:  MASTER</h5>
+            <p>The data will be saved until you click the "Reset All" button.</p>
+           </div>
+        </div>
+    </div>
+
+    <main class="container">
+        <section class="left-panel">
+            <div class="title-container">
+    <h1 id="project-title" contenteditable="true">Your Progress</h1>
+    <span class="edit-icon">✎</span>
+</div>
+            <div class="stats-container">
+                <p>Level: <span id="level-display">Beginner</span></p>
+                <p>Points: <span id="xp-counter">0</span> XP</p>
+            </div>
+            
+            <input type="text" id="goal-input" placeholder="What are your achievements today?">
+            
+            <div class="buttons-group">
+                <button id="main-btn" class="game-btn accept-btn">Grant XP</button>
+                <button id="reset-btn" class="game-btn danger-btn">Reset all</button>
+            </div>
+        </section>
+
+        <section class="right-panel">
+            <h2>Achievements:</h2>
+            <div id="achievements-list">
+                <p class="empty-msg">...</p>
+            </div>
+        </section>
+    </main>
+
+    <div id="modal-backdrop" class="modal-backdrop">
+        <div class="modal-window">
+            <h3>Reset Progress?</h3>
+            <p>This will erase all your experience and achievements forever.</p>
+            <div class="modal-buttons">
+                <button id="modal-confirm" class="game-btn danger-confirm-btn">I'm sure</button>
+                <button id="modal-cancel" class="game-btn cancel-btn">Cancel</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
